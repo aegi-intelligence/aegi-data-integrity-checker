@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.aegi-intelligence/aegi-data-integrity-checker",
+  "title": "AEGI Data Integrity Checker",
+  "description": "Validate AI agent outputs, API responses and workflow data before automated execution.",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=aegi-intelligence/aegi-data-integrity-checker"
+    }
+  ]
+}
